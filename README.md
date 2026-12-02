@@ -19,3 +19,7 @@
 6. Оператор сценарийді сақтайды, кейін оны ашып, өзгертеді немесе басқа сценариймен салыстырады.
 7. Талдаушы сақталған сценарийлер бойынша PDF есеп жасап, оны жүктеп алады.
 8. Жүйе әкімшісі пайдаланушыларды, рөлдерді және картаның негізгі қабаттарын (аудандар, жолдар, нысандар) басқарады.
+
+## Құжаттама
+- [Activity: ТЖ сценарийін модельдеу](docs/analysis/activity-model-scenario.png) ([.drawio](docs/analysis/activity-model-scenario.drawio))
+- [Sequence: ТЖ сценарийін модельдеу](docs/analysis/sequence-model-scenario.png) ([.drawio](docs/analysis/sequence-model-scenario.drawio))
