@@ -23,5 +23,5 @@
 ## Құжаттама
 - [Activity: ТЖ сценарийін модельдеу](docs/analysis/activity-model-scenario.png) ([.drawio](docs/analysis/activity-model-scenario.drawio))
 - [Sequence: ТЖ сценарийін модельдеу](docs/analysis/sequence-model-scenario.png) ([.drawio](docs/analysis/sequence-model-scenario.drawio))
-- [Sequence: ТЖ жуйесыне кыру login](<img width="900" height="600" alt="01-login" src="https://github.com/user-attachments/assets/7ec9fa87-1c66-4590-b900-763d2f324d3a" />
+- [Sequence: ТЖ жуйесыне кыру login](<img width="900" height="600" alt="01-login map" src="https://github.com/user-attachments/assets/bda575da-d1d8-46c7-9db6-27bbe1bb7570" />
 ) ([.drawio](docs/analysis/sequence-model-scenario.drawio))
